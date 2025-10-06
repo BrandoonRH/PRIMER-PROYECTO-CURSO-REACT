@@ -1,0 +1,38 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`MyAwesomeApp > Match con snapshot 1`] = `
+<div
+  data-testid="my-awesome-app"
+>
+  <h1
+    data-testid="name-heading"
+    style="font-family: monospace;"
+  >
+     
+    Brandon
+     
+  </h1>
+  <h3>
+    Ramirez
+  </h3>
+  <p
+    class="mi-clase"
+  >
+    lsdmd,    aklslñm,    alsam
+  </p>
+  <p>
+    Activo
+  </p>
+  <p>
+    Otro parafo
+  </p>
+  <p
+    style="color: red; background-color: skyblue; font-size: 80px;"
+  >
+    6
+  </p>
+  <p>
+    {"addre":"sllsm","code":897}
+  </p>
+</div>
+`;
